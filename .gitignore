@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+*.apk
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.xcuserstate
+xcuserdata/
+.env*
+.DS_Store
+*.log
+*.pem
+*client_secret*.json
+*.lnk
+
